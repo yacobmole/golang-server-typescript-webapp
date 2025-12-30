@@ -1,4 +1,4 @@
-# Simple Go Server
+# Go Server
 
 located under `/server`
 
@@ -18,7 +18,9 @@ Starts on port 8011
 
 When the server is running, you can access the API spec doc at http://localhost:8011/spec, you will also notice that on start the spec.json file is generated.
 
-# Simple Web App
+# Typescript WebApp
+
+located under `/web`
 
 this is just a vuejs web app that uses vite to bundle the app, it has a greeter box that when an input is entered, it will send the request to the go server. then shows the response.
 
